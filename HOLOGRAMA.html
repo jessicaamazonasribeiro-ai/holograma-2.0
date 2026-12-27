@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOLOGRAMA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080511;color:#f8f2ff;font-family:Arial,sans-serif}
+main{max-width:650px;margin:auto;padding:24px 16px 40px}
+.hero{text-align:center;padding:30px 18px;border:1px solid #8b35d6;border-radius:24px;background:radial-gradient(ellipse at top,#42106e,#12091f 65%);box-shadow:0 0 30px #8b2cff33}
+.logo{font-size:clamp(32px,9vw,52px);font-weight:900;letter-spacing:3px;color:#ead2ff;text-shadow:0 0 12px #a855f7,0 0 28px #9333ea}
+.subtitle{color:#cbb4e6}
+.art{height:180px;max-width:360px;margin:22px auto;border:1px solid #bd75ff;border-radius:20px;background:linear-gradient(135deg,#260844,#8b2cff,#10081c);display:grid;place-items:center;box-shadow:inset 0 0 35px #c084fc55,0 0 22px #9333ea35}
+.art span{font-size:76px;color:#f2dcff;text-shadow:0 0 24px #d8b4fe;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{transform:scale(1.08);text-shadow:0 0 36px #d8b4fe}}
+h2{text-align:center;color:#e9d5ff;margin:30px 0 18px}
+.plans{display:grid;gap:16px}
+.plan{padding:22px;border:1px solid #5e2b85;border-radius:20px;background:linear-gradient(145deg,#1c102b,#10091a);box-shadow:0 0 20px #7e22ce18}
+.plan.featured{border-color:#bd75ff;box-shadow:0 0 24px #9333ea35}
+.plan h3{margin:0;color:#e9d5ff;font-size:22px}
+.price{font-size:36px;font-weight:900;margin:10px 0;color:#fff}
+.price small{font-size:15px;font-weight:normal;color:#c8b4df}
+ul{color:#d8c9e8;line-height:1.8;padding-left:22px}
+button{width:100%;padding:14px;border:0;border-radius:12px;background:linear-gradient(90deg,#7e22ce,#a855f7);color:white;font-size:16px;font-weight:bold;cursor:pointer}
+button:hover{filter:brightness(1.15)}
+.foot{text-align:center;color:#9883b0;font-size:12px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="logo">HOLOGRAMA</div>
+<p class="subtitle">Uma experiência digital em outro nível.</p>
+<div class="art"><span>✦</span></div>
+<p>Escolha seu plano e comece agora.</p>
+</section>
+<h2>Planos disponíveis</h2>
+<section class="plans">
+<article class="plan">
+<h3>Plano Básico</h3>
+<div class="price">R$ 11,00 <small>/ 7 dias</small></div>
+<ul><li>Acesso por 7 dias</li><li>Experiência HOLOGRAMA</li></ul>
+<button onclick="alert('Entre em contato para ativar o Plano Básico.')">Escolher Básico</button>
+</article>
+<article class="plan featured">
+<h3>Plano Intermediário</h3>
+<div class="price">Consulte <small>o valor</small></div>
+<ul><li>Mais recursos e benefícios</li><li>Experiência ampliada</li></ul>
+<button onclick="alert('Entre em contato para ativar o Plano Intermediário.')">Escolher Intermediário</button>
+</article>
+</section>
+<p class="foot">HOLOGRAMA • Site</p>
+</main>
+</body>
+</html>
